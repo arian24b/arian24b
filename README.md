@@ -25,7 +25,7 @@ dotgo config
 
 | Tool | What it does |
 | --- | --- |
-| [aitc](https://github.com/arian24b/aitc) | Compare two prompt files by token count and estimated input cost. |
+| [aitc](https://github.com/arian24b/aitc) | Compare two prompt files by token count and estimated input cost. Install with `uv tool install aitc`. |
 | [ollamatools](https://github.com/arian24b/ollamatools) | Update models or move them between machines using ZIP backups. |
 | [pem](https://github.com/arian24b/pem) | Run Python jobs on demand or on a schedule and keep a log for each run. |
 | [cfui](https://github.com/arian24b/cfui) | Build Python CLIs with consistent prompts, help and terminal output. |
